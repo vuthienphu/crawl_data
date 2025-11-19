@@ -1,0 +1,6 @@
+2025/11/17-14:17:43.014 327c Reusing MANIFEST D:\Intern_hachi_tech\crawl_data\chrome_profile\Default\Local Storage\leveldb/MANIFEST-000001
+2025/11/17-14:17:43.020 327c Recovering log #3
+2025/11/17-14:17:43.022 327c Reusing old log D:\Intern_hachi_tech\crawl_data\chrome_profile\Default\Local Storage\leveldb/000003.log 
+2025/11/17-14:19:44.202 3bfc Level-0 table #5: started
+2025/11/17-14:19:44.218 3bfc Level-0 table #5: 25602 bytes OK
+2025/11/17-14:19:44.234 3bfc Delete type=0 #3
